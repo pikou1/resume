@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+div {
+    width: 80vw;
+    margin: 0 auto;
+}
+
+header {
+    background-color: aquamarine;
+}
+
+header h1 {
+    color: cadetblue;
+}
+
+li, a {
+    font-size: calc(2px + 1vw);
+}
+
+h1 {
+    font-size: calc(2px + 3vw)
+}
+
+p {
+    font-size: calc(2px + 1.5vw);
+}
+
+nav {
+    background-color: orange;
+    padding: 1%;
+    text-align: center;
+    width: 30%;
+}
+
+nav ul {
+    padding-left: 0;
+}
+
+nav ul li {
+    display: block;
+    border: 3px solid indigo;
+    padding: 7%;
+    margin: 20% 0;
+    background-color: lavenderblush;
+}
+
+nav a{
+    text-decoration: none;
+}
+
+main {
+    background-color: azure;
+    height: 100vh;
+    width: 70%;
+    padding: 1%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+main a{
+    font-size: calc(2px + 1.5vw);
+    text-decoration: none;
+}
+
+footer {
+    background-color: aquamarine;
+    text-align: center;
+}
+
+footer p {
+    color: cadetblue;
+}
+
+footer a{
+    font-size: calc(2px + 1.5vw);
+    text-decoration: none;
+}
+
+#page-wrapper{
+    width: 80vw;
+    margin: auto;
+}
+
+#container{
+    display: flex;
+    flex-direction: row;
+    width: 100%
+}
+
+@media screen and (max-width: 900px) {
+    #container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    nav{
+        width: 100%;
+        text-align: center;
+        padding: 5% 3%;
+    }
+    nav ul li {
+        display: inline;
+        padding: 2%;
+        margin: 1% 1%;
+    }
+    main{
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    main p{
+        font-size: calc(2px + 2.5vw);
+    }
+
+    footer{
+        text-align: center;
+    }
+}

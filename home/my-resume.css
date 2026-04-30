@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+div {
+    width: 80vw;
+    margin: 0 auto;
+}
+
+header {
+    background-color: cornflowerblue;
+}
+
+header h1 {
+    color: aliceblue;
+}
+
+li, a {
+    font-size: calc(2px + 1vw);
+}
+
+h1 {
+    font-size: calc(2px + 3vw)
+}
+
+header p {
+    font-size: calc(2px + 1.5vw)
+}
+
+main p {
+    font-size: calc(2px + 1.5vw);
+}
+
+footer p {
+    font-size: calc(2px + 2vw);
+}
+
+nav {
+    background-color: orange;
+    padding-left: 0;
+    text-align: center;
+    width: 30%;
+}
+
+nav ul {
+    padding-left: 0;
+}
+
+nav ul li {
+    display: block;
+    border: 3px solid indigo;
+    padding: 5%;
+    margin: 50% 0;
+    background-color: lavenderblush;
+}
+
+nav a{
+    text-decoration: none;
+}
+
+main {
+    background-color: blanchedalmond;
+    color: blue;
+    height: 150vh;
+    width: 70%;
+    padding: 0 1%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+main h2{
+    text-align: center;
+}
+
+main p {
+    color: brown;
+}
+
+main a #movie{
+    display: none;
+}
+
+footer {
+    background-color: cornflowerblue;
+}
+
+footer p {
+    color: aliceblue;
+    text-align: center;
+}
+
+footer a{
+    font-size: calc(2px + 2vw);
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}
+
+#page-wrapper{
+    width: 80vw;
+    margin: auto;
+}
+
+#container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+@media screen and (max-width: 900px) {
+    #container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    nav{
+        width: 100%;
+        text-align: center;
+        padding: 5% 3%;
+    }
+    nav ul li {
+        display: inline;
+        margin: 1% 4%;
+        padding: 0.7%;
+    }
+
+    main{
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+    }
+    main p {
+        font-size: calc(2px + 2vw);
+    }
+
+    main a #movie{
+        max-width: 100%;
+        display: block;
+        margin: auto;
+    }
+
+    main a #portrait{
+        display: none;
+    }
+
+    footer{
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 700px){
+    main a #movie{
+        display: none;
+    }
+
+    main a #portrait{
+        display: block;
+        max-width: 100%;
+        margin: auto;
+    }
+}
